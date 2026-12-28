@@ -37,8 +37,6 @@ python grade.py gt/ predictions/
    najmanje površine (`cv2.minAreaRect`), sa uglom duže strane u [0, 180).
 
 Svi parametri su u klasi `Params` u `detect.py` i isti su za sve slike.
-Vrijednosti su birane ručno, poređenjem nekoliko varijanti na ovih šest slika,
-pa rezultat na novim slikama može biti nešto drugačiji.
 
 ## Rezultat
 
